@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<books>
+    <book>
+        <id>1</id>
+        <title>Android Development</title>
+        <authors>
+            <author>John Smith</author>
+        </authors>
+        <price>45.99</price>
+        <publication_date>2023-01-15</publication_date>
+        <category>Programming</category>
+    </book>
+    <book>
+        <id>2</id>
+        <title>Data Structures</title>
+        <authors>
+            <author>Sarah Lee</author>
+            <author>Jane Doe</author>
+        </authors>
+        <price>30.50</price>
+        <publication_date>2022-08-10</publication_date>
+        <category>Computer Science</category>
+
+    </book>
+    <book>
+        <id>3</id>
+        <title>Node js</title>
+        <authors>
+            <author>Shah hussain</author>
+            <author>Haider Ali</author>
+        </authors>
+        <price>50.50</price>
+        <publication_date>2025-08-10</publication_date>
+        <category>Computer Science</category>
+
+    </book>
+</books>
